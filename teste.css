@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+  width: 100%;
+  background: #e7efff;
+  color: #0b3d91;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+header .search-bar {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+}
+
+header .search-bar input {
+  border: none;
+  outline: none;
+  padding: 8px 12px;
+  width: 180px;
+}
+
+header .search-bar button {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #0b3d91;
+  margin-left: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+header nav a:hover {
+  color: #4169e1;
+}
+
+header .premium {
+  background: #0b3d91;
+  color: white !important;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+.sidebar {
+  background: #e7efff;
+  color: #0b3d91;
+  border-radius: 12px;
+  padding: 25px;
+  flex: 0 0 250px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  height: fit-content;
+}
+
+.sidebar img.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.sidebar .quote {
+  font-style: italic;
+  margin: 10px 0;
+  color: #555;
+}
+
+.edit-btn {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #4169e1;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content {
+  width: 60%;
+  max-width: 700px;
+}
+
+.main-content h1 {
+  color: #0b3d91;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.job-card {
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 18px;
+  gap: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+}
+
+.job-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #e7efff;
+}
+
+.job-info h3 {
+  color: #0b3d91;
+  margin-bottom: 5px;
+}
+
+.details-btn {
+  margin-left: auto;
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  background: #4169e1;
+}
+
+/* ===== CHAT FIXA ===== */
+.chat-sidebar {
+  position: fixed;
+  top: 70px;
+  right: 0;
+  width: 300px;
+  height: calc(100vh - 70px);
+  background: white;
+  box-shadow: -2px 0 6px rgba(0,0,0,0.1);
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+.chat-header {
+  background: #e7efff;
+  color: #0b3d91;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px 0 0 0;
+  font-weight: 600;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px;
+  background: #f4f6f8;
+  border-radius: 6px;
+}
+
+.chat-input button {
+  background: #0b3d91;
+  color: white;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 1100px) {
+  .main-content {
+    width: 90%;
+  }
+  .chat-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .sidebar {
+    width: 100%;
+    max-width: 350px;
+  }
+}
